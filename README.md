@@ -1,6 +1,4 @@
 # Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
-### DATE: 
-
 ## AIM:
 ### To simulate the construction of cartesian 3D printer and to get in-depth knowledge of mechatronics of cartesian 3D printers.
 
@@ -59,9 +57,10 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
 
 ## Output:
+<img width="1256" height="801" alt="Screenshot 2026-12-05 154517" src="https://github.com/user-attachments/assets/37e36be1-1e01-4957-833d-94c5e575e78d" />
 
-### Name: 
-### Register Number:
+### Name: SANJAI T
+### Register Number:21224240144
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
